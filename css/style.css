@@ -1,0 +1,175 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+.container-1 {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(
+    135deg,
+    #121212 25%,
+    #1a1a1a 25%,
+    #1a1a1a 50%,
+    #121212 50%,
+    #121212 75%,
+    #1a1a1a 75%,
+    #1a1a1a
+  );
+  background-size: 40px 40px;
+  animation: move 4s linear infinite;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 80px;
+  font-family: Impact, sans-serif;
+  margin: 60px 0;
+  color: #fff;
+  text-shadow: 0 0 4px #fff, 0 0 6px #fff;
+}
+
+p {
+  position: relative;
+  font-size: clamp(16px, 3vw, 30px);
+  font-weight: 900;
+  margin: 8px 0 22px;
+  line-height: 1.15;
+  color: #fff;
+  z-index: 2;
+}
+.shado {
+  text-shadow: 0 0 4px #fff;
+}
+p::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: transparent;
+  background: linear-gradient(
+    90deg,
+    #ff007f,
+    #9d00ff,
+    #00fff0,
+    #ffcc00,
+    #ff007f
+  );
+  background-size: 300%;
+  background-clip: text;
+  filter: blur(6px);
+  animation: glowMove 4s linear infinite;
+  z-index: -1;
+}
+
+.button {
+  position: relative;
+  padding: 14px 42px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  overflow: hidden;
+  background: rgb(26, 26, 26);
+  display: inline-block;
+  z-index: 3;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+.button span {
+  position: relative;
+  z-index: 15;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.button::before {
+  content: "";
+  background: rgb(0 0 0);
+  border-radius: inherit;
+  height: calc(100% - 4px);
+  width: calc(100% - 4px);
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  z-index: 12;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.4s ease;
+}
+
+.button:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.bubble-layer {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  filter: blur(10px);
+  z-index: 0;
+  pointer-events: none;
+}
+.bubble-1 {
+  background: #ff007f;
+  top: -20%;
+  left: -10%;
+  animation: moveUpRight 6s ease-in-out infinite;
+}
+.bubble-2 {
+  background: #ff6a00;
+  top: 0%;
+  left: 10%;
+  animation: moveDownLeft 5s ease-in-out infinite;
+  animation-delay: 1s;
+}
+.bubble-3 {
+  background: #ffcc00;
+  top: 20%;
+  left: 50%;
+  animation: moveRight 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+.bubble-4 {
+  background: #00fff0;
+  top: -20%;
+  left: 70%;
+  animation: moveUpLeft 7s ease-in-out infinite;
+  animation-delay: 3s;
+}
+.bubble-5 {
+  background: #9d00ff;
+  top: 30%;
+  left: -10%;
+  animation: moveDownRight 3s ease-in-out infinite;
+  animation-delay: 4s;
+}
+.bubble-6 {
+  background: #ff007f;
+  top: -10%;
+  left: 30%;
+  animation: moveLeft 8s ease-in-out infinite;
+  animation-delay: 0.5s;
+}

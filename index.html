@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    <!--meta data-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--title-->
+    <title>Quotes App</title>
+    <!--links-->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/animation.css">
+    <link rel="stylesheet" href="./css/style.css" />
+
+  </head>
+  <body>
+    <div class="container-1">
+      <div>
+        <h1>Quote of the Day</h1>
+      </div>
+      <div>
+        <p class="shado">Press the button below to recieve a random quote!</p>
+        <button class="button m-auto" onclick="generate();">
+          <div class="bubble-layer bubble-1"></div>
+          <div class="bubble-layer bubble-2"></div>
+          <div class="bubble-layer bubble-3"></div>
+          <div class="bubble-layer bubble-4"></div>
+          <div class="bubble-layer bubble-5"></div>
+          <div class="bubble-layer bubble-6"></div>
+          <span>New Quote</span>
+        </button>
+        <p id="quote"></p>
+        <p id="author" class="shado"></p>
+      </div>
+    </div>
+    <script src="./JS/main.js"></script>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
